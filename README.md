@@ -218,3 +218,10 @@ With `--json`, each converted file emits one JSON object on its own line, follow
 3. Run `document.py` to populate `<component>/reference/`.
 4. Optionally curate a `<component>/docs/` tree from the reference files.
 5. Add an entry to the Components table above.
+
+---
+
+## License & Attribution
+
+- Tooling (`document.py`, `convert_all.sh`) and original curated documentation are licensed under the [MIT License](LICENSE).
+- Manufacturer datasheet conversions (`reference/` directories) and trademarks remain the property of their respective owners; see [NOTICE.md](NOTICE.md).
