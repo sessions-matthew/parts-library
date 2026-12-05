@@ -1,0 +1,14 @@
+# Source PDFs
+sections/
+*.pdf
+*.PDF
+
+# OS / Python / logs
+.DS_Store
+__pycache__/
+*.pyc
+convert_all.log
+
+# Nested legacy git / tool metadata
+.git/
+.crush/

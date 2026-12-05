@@ -1,0 +1,42 @@
+# STM32L031G6U6 UFQFPN28 Pinout
+
+Source: STM32L031x4/x6 datasheet (DocID027063 Rev 4), Table 15 (Pin definitions), UFQFPN28 column.
+
+This table is for the standard UFQFPN28 package pinout (not the STM32L031GxUxS-only variant).
+
+| Pin | Signal (Reset Function) | Alternate Functions | Additional Functions |
+|---|---|---|---|
+| 1 | VDD | - | - |
+| 2 | PC14-OSC32_IN | - | OSC32_IN |
+| 3 | PC15-OSC32_OUT | - | OSC32_OUT |
+| 4 | NRST | - | - |
+| 5 | VDDA | - | - |
+| 6 | PA0-CK_IN | LPTIM1_IN1, TIM2_CH1, USART2_CTS, TIM2_ETR, COMP1_OUT | COMP1_INM6, ADC_IN0, RTC_TAMP2/WKUP1 |
+| 7 | PA1 | EVENTOUT, LPTIM1_IN2, TIM2_CH2, I2C1_SMBA, USART2_RTS, TIM21_ETR | COMP1_INP, ADC_IN1 |
+| 8 | PA2 | TIM21_CH1, TIM2_CH3, USART2_TX, LPUART1_TX, COMP2_OUT | COMP2_INM6, ADC_IN2, RTC_TAMP3/RTC_TS/RTC_OUT/WKUP3 |
+| 9 | PA3 | TIM21_CH2, TIM2_CH4, USART2_RX, LPUART1_RX | COMP2_INP, ADC_IN3 |
+| 10 | PA4 | SPI1_NSS, LPTIM1_IN1, USART2_CK, TIM22_ETR | COMP1_INM4, COMP2_INM4, ADC_IN4 |
+| 11 | PA5 | SPI1_SCK, LPTIM1_IN2, TIM2_ETR, TIM2_CH1 | COMP1_INM5, COMP2_INM5, ADC_IN5 |
+| 12 | PA6 | SPI1_MISO, LPTIM1_ETR, LPUART1_CTS, TIM22_CH1, EVENTOUT, COMP1_OUT | ADC_IN6 |
+| 13 | PA7 | SPI1_MOSI, LPTIM1_OUT, USART2_CTS, TIM22_CH2, EVENTOUT, COMP2_OUT | ADC_IN7 |
+| 14 | PB0 | EVENTOUT, SPI1_MISO, USART2_RTS, TIM2_CH3 | ADC_IN8, VREF_OUT |
+| 15 | PB1 | USART2_CK, SPI1_MOSI, LPUART1_RTS, TIM2_CH4 | ADC_IN9, VREF_OUT |
+| 16 | VSS | - | - |
+| 17 | VDD | - | - |
+| 18 | PA8 | MCO, LPTIM1_IN1, EVENTOUT, USART2_CK, TIM2_CH1 | - |
+| 19 | PA9 | MCO, I2C1_SCL, USART2_TX, TIM22_CH1 | - |
+| 20 | PA10 | I2C1_SDA, USART2_RX, TIM22_CH2 | - |
+| 21 | PA13 | SWDIO, LPTIM1_ETR, LPUART1_RX | - |
+| 22 | PA14 | SWCLK, LPTIM1_OUT, I2C1_SMBA, USART2_TX, LPUART1_TX | - |
+| 23 | PA15 | SPI1_NSS, TIM2_ETR, EVENTOUT, USART2_RX, TIM2_CH1 | - |
+| 24 | PB3 | SPI1_SCK, TIM2_CH2, EVENTOUT | COMP2_INN |
+| 25 | PB6 | USART2_TX, I2C1_SCL, LPTIM1_ETR, TIM21_CH1 | COMP2_INP |
+| 26 | PB7 | USART2_RX, I2C1_SDA, LPTIM1_IN2 | COMP2_INP, VREF_PVD_IN |
+| 27 | BOOT0 | - | - |
+| 28 | VSS | - | - |
+
+## Notes
+
+- Pins 25 and 26 are PB6 and PB7 for the standard UFQFPN28 part.
+- Alternate and additional functions are transcribed from Table 15 for STM32L031x4/x6.
+- The alternate STM32L031GxUxS-only UFQFPN28 pinout differs on upper pin numbers (see datasheet Figure 7 and the dedicated column in Table 15).
